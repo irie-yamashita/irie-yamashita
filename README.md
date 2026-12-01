@@ -1,6 +1,6 @@
 ## Hola, soc la Irie! 🍀
 
-Estudiant de primer any de **DAW** (Desenvolupament d'Aplicacions Web) a la **ITB**.
+Estudiant de **DAW** (Desenvolupament d'Aplicacions Web) a la **ITB**.
 
 **🌱 Aprenent:** ![image](https://github.com/user-attachments/assets/33a5659a-3b26-435f-aaba-912bae7b4d58)
 ![C# Badge](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
@@ -12,6 +12,5 @@ Estudiant de primer any de **DAW** (Desenvolupament d'Aplicacions Web) a la **IT
 
 **◀️ Fromació Anterior:** Animacions en 3D, Jocs i Entorns Interactius
 
-**🖥️ Portafoli:** https://sites.google.com/view/portafoli-irieyamashita/inici  
-**📫 Contacte:** irie.yamashita.7e8@itb.cat  
+**📫 Contacte:** irieyamashita3d@gmail.com 
 **🎮 Itch.io:** https://irieyamashita.itch.io/
