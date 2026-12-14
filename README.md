@@ -1,16 +1,32 @@
-## Hola, soc la Irie! 🍀
+## Hola, soc la Irie!
+Soc una jove Desenvolupadora web full-stack júnior de Barcelona.
 
-Estudiant de **DAW** (Desenvolupament d'Aplicacions Web) a la **ITB**.
+### Tech Stack
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)   
 
-**🌱 Aprenent:** ![image](https://github.com/user-attachments/assets/33a5659a-3b26-435f-aaba-912bae7b4d58)
-![C# Badge](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![image](https://github.com/user-attachments/assets/f0d173b6-6d79-4651-bbb5-8efa2388a3e8)
-![CSS Badge](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![image](https://github.com/user-attachments/assets/f8dde6c1-432c-4e12-a186-848f435e9068)
-![image](https://github.com/user-attachments/assets/ccfc70d9-ea76-423d-9c04-236868a15d26)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)   
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Pug](https://img.shields.io/badge/Pug-A86454?style=for-the-badge&logo=pug&logoColor=white)  
 
-**◀️ Fromació Anterior:** Animacions en 3D, Jocs i Entorns Interactius
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)  
 
-**📫 Contacte:** irieyamashita3d@gmail.com 
-**🎮 Itch.io:** https://irieyamashita.itch.io/
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)  
+
+### Contacte
+**📫 Contacte:** irieyamashita3d@gmail.com    
+**📌 Linkedin:** [irie-yamashita](https://www.linkedin.com/in/irie-yamashita-lopez/)  
+**🎮 Itch.io:** https://irieyamashita.itch.io/  
